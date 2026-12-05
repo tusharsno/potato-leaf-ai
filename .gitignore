@@ -1,0 +1,8 @@
+node_modules
+.next
+.venv
+__pycache__
+ml/data
+ml/models/cnn.pt
+.ipynb_checkpoints
+*.tsbuildinfo

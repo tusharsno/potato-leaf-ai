@@ -1,0 +1,16 @@
+{
+  "total": 2152,
+  "leaves": 538,
+  "classes": {
+    "Early_blight": 1000,
+    "Late_blight": 1000,
+    "healthy": 152
+  },
+  "splits": {
+    "train": 1504,
+    "val": 324,
+    "test": 324
+  },
+  "broken": 0,
+  "duplicates": 0
+}

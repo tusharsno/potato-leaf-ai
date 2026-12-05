@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+:root { color-scheme: dark; }
+body {
+  background:
+    radial-gradient(900px 500px at 10% -10%, rgb(16 185 129 / 0.18), transparent 60%),
+    radial-gradient(800px 500px at 100% 0%, rgb(139 92 246 / 0.16), transparent 60%),
+    #07100d;
+  min-height: 100vh;
+  @apply text-slate-100 antialiased;
+}
+@utility card { @apply rounded-2xl border border-white/10 bg-white/[0.04] backdrop-blur; }
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes scan { 0% { top: 0; } 50% { top: 96%; } 100% { top: 0; } }
+.rise { animation: rise .5s ease both; }
+.scan { animation: scan 1.6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .rise, .scan { animation: none; } }
